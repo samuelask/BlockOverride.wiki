@@ -3,12 +3,11 @@
 ## Using the mod:
 
 Example of a config:
-
 --------------------------------------------------------------------------
 
  Configuration file
  
-blocks {
+`blocks {
      List of blocks to override.
      Format: modid:blockname=hardness,resistance
      Example: minecraft:obsidian=5.0,1200.0
@@ -17,7 +16,7 @@ blocks {
     S:blockSettings <
 eextra:concrete_barricade=-1,3600000
      >
-}
+}`
 --------------------------------------------------------------------------
 
 This makes it so this concrete_barricade block from the mod "eextra" (Scape and run: Dimension) has a hardness of -1, and a resistance of 3600000. Effectivaly making it into bedrock.
