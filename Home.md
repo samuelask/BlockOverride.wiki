@@ -25,4 +25,8 @@ This makes it so this concrete_barricade block from the mod "eextra" (Scape and 
 You can of course go the other way around, this for example would make bedrock as weak like a grass block:
 minecraft:bedrock=0.6,0.6
 
-
+## Commands
+You can use the command `/blockoverride_reload` to reload the config ingame, changes will take affect immediately.
+## Development
+I want to expand this mod in the future to be able to change more block properties.
+Also to maybe add more commands, like directly adding a block you are holding in hand without to go into the config to add the block.
