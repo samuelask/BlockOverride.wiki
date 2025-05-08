@@ -6,14 +6,14 @@ Example of a config:
 
 --------------------------------------------------------------------------
 
-# Configuration file
+ Configuration file
  
 blocks {
-    # List of blocks to override.
-    # Format: modid:blockname=hardness,resistance
-    # Example: minecraft:obsidian=5.0,1200.0
-    # Note: Bedrock has a hardness of -1.0 by default, and resistance of 3600000.0
-    # Setting hardness to -1.0 may make blocks unbreakable (like bedrock).
+     List of blocks to override.
+     Format: modid:blockname=hardness,resistance
+     Example: minecraft:obsidian=5.0,1200.0
+     Note: Bedrock has a hardness of -1.0 by default, and resistance of 3600000.0
+     Setting hardness to -1.0 may make blocks unbreakable (like bedrock).
     S:blockSettings <
 eextra:concrete_barricade=-1,3600000
      >
