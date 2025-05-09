@@ -34,7 +34,7 @@ You can of course go the other way around, this for example would make bedrock a
 ## Commands
 * `/blockoverride help` Shows all commands and what they do.
 * `/blockoverride reload` Reloads the block override config. (Useful for more manual control, you dont need to reload the config after using `add`or `remove`)
-* `/blockoverride add` Adds the block in your hand to the config.
+* `/blockoverride add` Adds the block in your hand to the config. Will be used like this: `/blockoverride add <hardness|resistance> <value>`
 * `/blockoverride remove` Removes the block in your hand from the config.
 * `/blockoverride get` Gets the Hardness and Resistance value from the block in your hand.
 * `/blockoverride list` Lists all blocks that are currently overridden.
