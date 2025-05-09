@@ -26,7 +26,12 @@ You can of course go the other way around, this for example would make bedrock a
 minecraft:bedrock=0.6,0.6
 
 ## Commands
-You can use the command `/blockoverride_reload` to reload the config ingame, changes will take affect immediately.
+* `/blockoverride help` Shows all commands and what they do.
+* `/blockoverride reload` Reloads the block override config. (Useful for more manual control, you dont need to reload the config after using `add`or `remove`)
+* `/blockoverride add` Adds the block in your hand to the config.
+* `/blockoverride remove` Removes the block in your hand from the config.
+* `/blockoverride get` Gets the Hardness and Resistance value from the block in your hand.
+* `/blockoverride list` Lists all blocks that are currently overridden.
+
 ## Development
 I want to expand this mod in the future to be able to change more block properties.
-Also to maybe add more commands, like directly adding a block you are holding in hand without to go into the config to add the block.
