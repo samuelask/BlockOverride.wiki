@@ -2,28 +2,34 @@
 
 ## Using the mod:
 
-Example of a config:
+Using the mod is very simple, you can either edit blocks manually in the config or ingame using commands.
+Lets go over the config first.
+
+### Example of a config:
 
 
-`Configuration file`
- 
-`settings {`
 
-     List of blocks to override.
-     Format: modid:blockname=hardness,resistance
-     Example: minecraft:obsidian=5.0,1200.0
-     Note: Bedrock has a hardness of -1.0 by default, and resistance of 3600000.0
-     Setting hardness to -1.0 may make blocks unbreakable (like bedrock).
+
     S:blockSettings <
-    eextra:concrete_barricade=-1,3600000
-    >
-    }
---------------------------------------------------------------------------
+        eextra:concrete_barricade=-1.0,3600000.0
+     >
+
+ 
+
+
+ `Format: modid:blockname=hardness,resistance`
+
+Bedrock has a hardness of -1.0 by default, and resistance of 3600000.0
+
+Setting hardness to -1.0 may make blocks unbreakable (like bedrock).
+
+
 
 This makes it so this concrete_barricade block from the mod "eextra" (Scape and run: Dimension) has a hardness of -1, and a resistance of 3600000. Effectively making it into bedrock.
 
 You can of course go the other way around, this for example would make bedrock as weak like a grass block:
-minecraft:bedrock=0.6,0.6
+
+`minecraft:bedrock=0.6,0.6`
 
 ## Commands
 * `/blockoverride help` Shows all commands and what they do.
